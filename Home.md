@@ -21,4 +21,4 @@
     - Запустить файл *`server.py`* из каталога *`source`*, используя команду *`python3.7 server.py`*.
 - Android-приложение
     - Выполнить команду *`gradlew assembleDebug`*
-    - Apk-файл может быть найден в `*app/build/outputs/apk/app-debug.apk`*
+    - Apk-файл может быть найден в *`app/build/outputs/apk/app-debug.apk`*
